@@ -1,0 +1,21 @@
+# ===== AIFit .gitignore =====
+# Rac build C# - khong dua len git
+bin/
+obj/
+TestResults/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Node / frontend (phong khi sau nay push frontend)
+node_modules/
+dist/
+
+# Log & file tam
+*.log
+
+# Config local (theo may, khong day len)
+appsettings.Development.json
